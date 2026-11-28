@@ -2,7 +2,6 @@
 
 **A free, fast download manager for Windows, macOS and Linux: split files across connections, resume anything, grab torrents and web video.**
 
-[![build](https://github.com/Chanthul4054/download-manager/actions/workflows/build.yml/badge.svg)](https://github.com/Chanthul4054/download-manager/actions/workflows/build.yml)
 [![release](https://img.shields.io/github/v/release/Chanthul4054/download-manager)](https://github.com/Chanthul4054/download-manager/releases/latest)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
